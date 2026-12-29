@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Local Obsidian vault used for development
+.obsidian/
+
+# Plugin runtime data (contains your Readest email and sync state)
+data.json
+data.json.bak
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+*.log
+
+# Build output is committed on purpose: main.js is the file Obsidian loads,
+# and keeping it makes the repository usable with BRAT or a manual install
+# without running a build first.

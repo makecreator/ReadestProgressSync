@@ -1,0 +1,18 @@
+{
+  "name": "readest-progress-sync",
+  "version": "0.6.0",
+  "private": true,
+  "description": "Obsidian plugin that syncs all Readest book reading progress into a single Markdown file.",
+  "scripts": {
+    "build": "node esbuild.config.mjs production",
+    "dev": "node esbuild.config.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.3"
+  },
+  "type": "module"
+}

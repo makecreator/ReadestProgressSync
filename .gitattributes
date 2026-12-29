@@ -1,0 +1,13 @@
+# Normalize line endings: LF in the repository and in the working tree,
+# so Windows and macOS/Linux checkouts behave the same and `git add` stops
+# warning about LF -> CRLF conversion.
+* text=auto eol=lf
+
+# Binary files are never converted
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.zip binary

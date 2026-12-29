@@ -1,0 +1,9 @@
+{
+  "id": "readest-progress-sync",
+  "name": "Readest 阅读进度",
+  "version": "0.6.0",
+  "minAppVersion": "1.13.0",
+  "description": "将所有 Readest 书籍的阅读进度同步到一个 Markdown 文件。",
+  "author": "makecreator",
+  "isDesktopOnly": false
+}

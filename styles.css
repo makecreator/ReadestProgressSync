@@ -1,0 +1,11 @@
+.readest-progress-status {
+  cursor: pointer;
+}
+
+.readest-progress-status[data-state="syncing"] {
+  opacity: 0.7;
+}
+
+.readest-progress-status[data-state="error"] {
+  color: var(--text-error);
+}
