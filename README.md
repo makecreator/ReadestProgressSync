@@ -30,8 +30,6 @@
 
 ## 安装
 
-**从社区插件市场安装（推荐）**：Obsidian「设置 → 第三方插件 → 社区插件 → 浏览」，搜索 **Readest 阅读进度** 后安装并启用。
-
 **手动安装**：
 
 1. 在仓库的 Releases 页面下载最新版本的 `main.js`、`manifest.json`、`styles.css`；
