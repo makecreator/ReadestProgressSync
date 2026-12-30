@@ -142,7 +142,7 @@ function compareBooks(a, b) {
   const missingA = !Number.isFinite(timeA);
   const missingB = !Number.isFinite(timeB);
   if (missingA !== missingB) return missingA ? 1 : -1;
-  if (!missingA && !missingB && timeA !== timeB) return timeA - timeB;
+  if (!missingA && !missingB && timeA !== timeB) return timeB - timeA;
   return a.title.localeCompare(b.title, "zh-CN", { numeric: true });
 }
 function sortBooks(books) {
