@@ -196,9 +196,9 @@ function compareBooks(a: BookProgress, b: BookProgress): number {
   const missingA = !Number.isFinite(timeA);
   const missingB = !Number.isFinite(timeB);
 
-  // Oldest read first; books without a usable date stay at the bottom.
+  // Most recently read first; books without a usable date stay at the bottom.
   if (missingA !== missingB) return missingA ? 1 : -1;
-  if (!missingA && !missingB && timeA !== timeB) return timeA - timeB;
+  if (!missingA && !missingB && timeA !== timeB) return timeB - timeA;
 
   return a.title.localeCompare(b.title, "zh-CN", { numeric: true });
 }

@@ -62,10 +62,12 @@ test("normalizes books, filters deleted entries and de-duplicates", () => {
 
   assert.deepEqual(
     books.map((book) => book.hash),
-    ["a", "b"]
+    ["b", "a"]
   );
-  assert.equal(books[1].percent, 100);
-  assert.equal(books[0].title, "Book A");
+  // Most recently read first.
+  assert.equal(books[0].title, "Book B");
+  assert.equal(books[0].percent, 100);
+  assert.equal(books[1].title, "Book A");
 });
 
 test("renders one table containing every book", () => {
@@ -268,14 +270,14 @@ test("uses Readest reading status for finished and unread books", () => {
   assert.match(markdown, /搁置 1 本/);
 });
 
-test("sorts oldest reading date first and keeps missing dates at the bottom", () => {
+test("sorts newest reading date first and keeps missing dates at the bottom", () => {
   const books = normalizeBooks([
     { book_hash: "new", title: "New", progress: [1, 10], updated_at: "2026-03-01T00:00:00Z" },
     { book_hash: "none", title: "None", progress: [1, 10] },
     { book_hash: "old", title: "Old", progress: [1, 10], updated_at: "2025-01-01T00:00:00Z" },
     { book_hash: "mid", title: "Mid", progress: [1, 10], updated_at: "2025-06-01T00:00:00Z" }
   ]);
-  assert.deepEqual(books.map((book) => book.hash), ["old", "mid", "new", "none"]);
+  assert.deepEqual(books.map((book) => book.hash), ["new", "mid", "old", "none"]);
 });
 
 test("reads created_at and retained metadata from a deleted tombstone", async () => {
