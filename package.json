@@ -1,6 +1,6 @@
 {
   "name": "readest-progress-sync",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "private": true,
   "description": "Obsidian plugin that syncs all Readest book reading progress into a single Markdown file.",
   "scripts": {
